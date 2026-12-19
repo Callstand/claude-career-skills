@@ -50,7 +50,7 @@ If the call returns `status: "needs_input"`, ask the user for the fields listed 
 
 If you don't have the `draft` and `critique` tools from Callstand, tell the user in one short step and stop:
 
-- **Claude:** Settings → Connectors → Add custom connector → paste `https://callstand.com/mcp` → Connect and sign in.
+- **Claude:** open https://claude.ai/directory/connectors/callstand (Callstand in Claude's connector directory) → Connect and sign in.
 - **Claude Code:** run `claude mcp add --transport http callstand https://callstand.com/mcp`, then type `/mcp` and sign in.
 - **ChatGPT:** Plugins → **+** → Add custom MCP server → `https://callstand.com/mcp` → OAuth → sign in.
 

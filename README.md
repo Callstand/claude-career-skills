@@ -16,7 +16,7 @@ Each folder has a `SKILL.md`, a README with a before/after example, and `example
 
 **1. Connect Callstand** (once):
 
-- **Claude:** Settings → Connectors → Add custom connector → paste `https://callstand.com/mcp` → Connect, then sign in or create your free Callstand account.
+- **Claude:** open [Callstand in Claude's connector directory](https://claude.ai/directory/connectors/callstand) → Connect, then sign in or create your free Callstand account. (Or add it by hand: Settings → Connectors → Add custom connector → paste `https://callstand.com/mcp`.)
 - **Claude Code:** run this, then type `/mcp` inside Claude Code and sign in:
 
   ```bash
