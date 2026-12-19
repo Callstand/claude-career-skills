@@ -12,7 +12,7 @@
       "name": "callstand-career",
       "source": "./",
       "description": "Career connector skills that run on Callstand: write or review a cover letter from your real background and the job description.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "author": {
         "name": "Callstand"
       },
