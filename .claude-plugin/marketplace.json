@@ -1,0 +1,26 @@
+{
+  "name": "callstand-career-skills",
+  "owner": {
+    "name": "Callstand",
+    "url": "https://callstand.com"
+  },
+  "metadata": {
+    "description": "Career skills for Claude Code that call Callstand: cover letters, and more on the way."
+  },
+  "plugins": [
+    {
+      "name": "callstand-career",
+      "source": "./",
+      "description": "Career connector skills that run on Callstand: write or review a cover letter from your real background and the job description.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Callstand"
+      },
+      "homepage": "https://github.com/callstand/claude-career-skills",
+      "license": "MIT",
+      "keywords": ["claude-skills", "career", "cover-letter", "job-search", "callstand"],
+      "strict": false,
+      "skills": ["./skills/cover-letter-examples"]
+    }
+  ]
+}
