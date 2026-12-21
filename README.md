@@ -1,6 +1,6 @@
 # Claude Career Skills
 
-Claude skills (agent skills in the `SKILL.md` format) for job hunting: cover letters now, with résumé checks, salary negotiation and more on the way. They work in Claude Code as a plugin, and in Claude and ChatGPT through the Callstand connector.
+Claude skills (agent skills in the `SKILL.md` format) for job hunting: résumé checks, cover letters, salary negotiation, resignation letters and reference letters, with more on the way. They work in Claude Code as a plugin, and in Claude and ChatGPT through the Callstand connector.
 
 These are **connector skills**. Each `SKILL.md` tells your AI what to ask you and which Callstand call to make. The expert work runs on [Callstand](https://callstand.com/?utm_source=github&utm_campaign=claude-career-skills), paid per use, and the skill files here are MIT-licensed.
 
@@ -9,6 +9,10 @@ These are **connector skills**. Each `SKILL.md` tells your AI what to ask you an
 | Skill | What it does | Runs on | Page |
 |---|---|---|---|
 | [cover-letter-examples](skills/cover-letter-examples/) | Writes a short, specific cover letter from the job description and your real background, or reviews the one you have. | Callstand ($0.50 per run) | [Cover Letter Writer](https://callstand.com/skills/cover-letter-examples?utm_source=github&utm_campaign=claude-career-skills) |
+| [resume-checker](skills/resume-checker/) | Checks your résumé against a real job description, ranks the top fixes and rewrites your weakest bullets from your own facts, or tailors it to the posting. | Callstand ($0.50 per run) | [Resume Checker](https://callstand.com/skills/resume-checker?utm_source=github&utm_campaign=claude-career-skills) |
+| [salary-negotiation](skills/salary-negotiation/) | Plans your numbers and writes the counter offer email, the call script and replies to pushback, or reviews a raise request you wrote. | Callstand ($0.50 per run) | [Salary Negotiation](https://callstand.com/skills/salary-negotiation?utm_source=github&utm_campaign=claude-career-skills) |
+| [resignation-letter](skills/resignation-letter/) | Writes a short, clean resignation letter plus what to say to your manager first, or fixes the draft you have. | Callstand ($0.50 per run) | [Resignation Letter Writer](https://callstand.com/skills/resignation-letter?utm_source=github&utm_campaign=claude-career-skills) |
+| [reference-letter](skills/reference-letter/) | Writes a reference letter, recommendation letter or character letter from your real examples, or checks the one you've drafted. | Callstand ($0.50 per run) | [Reference Letter Writer](https://callstand.com/skills/reference-letter?utm_source=github&utm_campaign=claude-career-skills) |
 
 Each folder has a `SKILL.md`, a README with a before/after example, and `examples/` with real outputs (fictional people and companies).
 

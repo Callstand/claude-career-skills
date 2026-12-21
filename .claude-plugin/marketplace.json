@@ -5,22 +5,38 @@
     "url": "https://callstand.com"
   },
   "metadata": {
-    "description": "Career skills for Claude Code that call Callstand: cover letters, and more on the way."
+    "description": "Career skills for Claude Code that call Callstand: résumé checks, cover letters, salary negotiation, resignation letters and reference letters."
   },
   "plugins": [
     {
       "name": "callstand-career",
       "source": "./",
-      "description": "Career connector skills that run on Callstand: write or review a cover letter from your real background and the job description.",
-      "version": "0.1.1",
+      "description": "Career connector skills that run on Callstand: check a résumé, write or review a cover letter, negotiate salary, write a resignation letter or a reference letter, from your real facts.",
+      "version": "0.2.0",
       "author": {
         "name": "Callstand"
       },
       "homepage": "https://github.com/callstand/claude-career-skills",
       "license": "MIT",
-      "keywords": ["claude-skills", "career", "cover-letter", "job-search", "callstand"],
+      "keywords": [
+        "claude-skills",
+        "career",
+        "job-search",
+        "resume",
+        "cover-letter",
+        "salary-negotiation",
+        "resignation-letter",
+        "reference-letter",
+        "callstand"
+      ],
       "strict": false,
-      "skills": ["./skills/cover-letter-examples"]
+      "skills": [
+        "./skills/cover-letter-examples",
+        "./skills/resume-checker",
+        "./skills/salary-negotiation",
+        "./skills/resignation-letter",
+        "./skills/reference-letter"
+      ]
     }
   ]
 }
