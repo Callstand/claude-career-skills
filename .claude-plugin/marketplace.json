@@ -5,14 +5,14 @@
     "url": "https://callstand.com"
   },
   "metadata": {
-    "description": "Career skills for Claude Code that call Callstand: résumé checks, cover letters, salary negotiation, resignation letters and reference letters."
+    "description": "Career skills for Claude Code: résumé checks, cover letters, LinkedIn headlines, salary negotiation, letters of intent, resignation letters and reference letters."
   },
   "plugins": [
     {
       "name": "callstand-career",
       "source": "./",
-      "description": "Career connector skills that run on Callstand: check a résumé, write or review a cover letter, negotiate salary, write a resignation letter or a reference letter, from your real facts.",
-      "version": "0.2.0",
+      "description": "Career skills: check a résumé, write a cover letter, LinkedIn headline (free), salary negotiation plan, letter of intent, resignation letter or reference letter from your real facts. Most run on Callstand.",
+      "version": "0.3.0",
       "author": {
         "name": "Callstand"
       },
@@ -27,7 +27,9 @@
         "salary-negotiation",
         "resignation-letter",
         "reference-letter",
-        "callstand"
+        "callstand",
+        "letter-of-intent",
+        "linkedin-headline"
       ],
       "strict": false,
       "skills": [
@@ -35,7 +37,9 @@
         "./skills/resume-checker",
         "./skills/salary-negotiation",
         "./skills/resignation-letter",
-        "./skills/reference-letter"
+        "./skills/reference-letter",
+        "./skills/letter-of-intent",
+        "./skills/linkedin-headline-examples"
       ]
     }
   ]
