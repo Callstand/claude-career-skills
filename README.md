@@ -55,7 +55,8 @@ Each Callstand run costs $0.50 from prepaid credits; new accounts get free credi
 
 ## More skills
 
-[Best Claude Skills (Curated)](https://github.com/callstand/best-claude-skills): a curated list of open-source and Callstand skills for marketing, career, YouTube, business, design, writing and more.
+- [Claude Growth Skills](https://github.com/callstand/claude-growth-skills): B2B marketing plans, sales and follow-up emails, brand voice guides and newsletters.
+- [Best Claude Skills (Curated)](https://github.com/callstand/best-claude-skills): a curated list of open-source and Callstand skills for marketing, career, YouTube, business, design, writing and more.
 
 ## License
 
